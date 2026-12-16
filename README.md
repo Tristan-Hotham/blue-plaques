@@ -1,3 +1,5 @@
+> **Release note, 16 December 2026.** The corrected LICENSE covers the original code under MIT and the author’s text and derived data under CC BY-SA 4.0 where the author holds the rights. The Hull Domesday notice in the original archive was unrelated. See LICENSE for separate source terms. See [LICENCES.md](LICENCES.md) for component terms. The methods below describe the original study.
+
 # Who Gets a Blue Plaque?
 
 Who Britain chooses to remember on its walls, and where: 1,037 English Heritage (and predecessor) blue plaques in London parsed from Wikipedia's lists, 5,428 people in Wikidata with an Open Plaques subject ID, and 6,476 plaques mapped in OpenStreetMap across the UK.
