@@ -20,10 +20,15 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-This licence covers the code in code/ and the page scripts. The derived data in
-data/ and the text of the page are released under CC BY-NC-SA 4.0 (see README.md),
-because they include Hull Domesday Project figures (CC BY-NC-SA). Historical town
-populations derive from Wikipedia (CC BY-SA 4.0). Contains OS data © Crown copyright
-and database right 2026 (OS Open Names) and ONS data, Open Government Licence v3.0.
-Coin records: Fitzwilliam Museum, EMC/SCBI database; only derived counts, record
-numbers and links are included.
+The MIT licence above covers the author’s original software.
+
+Plaque and location data
+
+Wikipedia plaque lists carry CC BY-SA 4.0. Wikidata supplies structured information under CC0. The OSM plaque data and map points retain ODbL 1.0, © OpenStreetMap contributors. ONS information retains its Open Government Licence credits.
+
+As stated in README.md, the author’s original text and derived data are CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/) where the author holds the relevant rights. Third-party material, including separately licensed database components, retains its own terms.
+
+https://opendatacommons.org/licenses/odbl/1-0/index.html
+https://foundation.wikimedia.org/wiki/Policy%3ATerms_of_Use/en
+
+See README.md for source-specific credits and citations.
